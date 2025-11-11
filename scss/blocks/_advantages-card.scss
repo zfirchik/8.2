@@ -1,0 +1,41 @@
+.advantages-card {
+
+  @include vp-1024 {
+    background-color: $color-solitude-1;
+    padding: 32px 20px;
+    min-height: 144px;
+    border-radius: 16px;
+    text-align: center;
+  }
+
+  @media (min-width: 1290px) {
+    min-height: unset;
+  }
+
+  &__title {
+    margin: 0 0 4px 0;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    color: $color-black-russian;
+
+    @include vp-1024 {
+      margin: 0 0 8px 0;
+      font-size: 24px;
+      line-height: 28px;
+    }
+  }
+
+  &__desc {
+    margin: 0;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: $color-storm-grey-1;
+
+    @include vp-768 {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+}

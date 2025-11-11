@@ -1,0 +1,89 @@
+.gains-card {
+  padding: 20px;
+  background-color: $color-solitude-1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  min-height: 200px;
+
+  @media (min-width: 600px) {
+    min-height: 280px;
+  }
+
+  @include vp-1024 {
+    min-height: 244px;
+    background-color: unset;
+    align-items: center;
+    text-align: center;
+    min-height: unset;
+    padding: 0;
+    gap: 16px;
+  }
+
+  @include vp-1304 {
+    min-height: 216px;
+  }
+
+  &__icon {
+
+    &-wrapper {
+      width: 32px;
+      height: 32px;
+
+      @include vp-1024 {
+        margin: 0 0 4px 0;
+        width: 64px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background-color: $color-royal-blue-1;
+        color: $color-white;
+      }
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    color: $color-black-russian;
+
+    @include vp-1024 {
+      font-size: 24px;
+      line-height: 28px;
+    }
+  }
+
+  &__desc {
+    margin: 0;
+    font-size: 14px;
+    line-height: 18px;
+    color: $color-storm-grey-3;
+
+    @include vp-1024 {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+
+  &__link {
+    font-size: 14px;
+    line-height: 18px;
+    color: $color-royal-blue-1;
+
+    @include vp-1024 {
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $color-free-speech-blue;
+    }
+  }
+}

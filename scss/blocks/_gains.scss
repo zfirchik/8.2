@@ -1,0 +1,111 @@
+.gains {
+  margin: 0 0 60px 0;
+  overflow: hidden;
+
+  @include vp-1024 {
+    margin: 0 0 100px 0;
+  }
+
+  @include vp-1304 {
+    margin: 0 0 120px 0;
+  }
+
+  &__heading {
+    margin: 0 0 28px 0;
+
+    @include vp-768 {
+      margin: 0 0 32px 0;
+    }
+
+    @include vp-1024 {
+      margin: 0 0 60px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    @include vp-1304 {
+      margin: 0 0 80px 0;
+    }
+
+    &-title {
+      font-size: 26px;
+      line-height: 32px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: $color-black-russian;
+      background-color: $color-white;
+      margin: 0 0 16px 0;
+      position: relative;
+
+      @include vp-768 {
+        font-size: 28px;
+        line-height: 32px;
+      }
+
+      @include vp-1024 {
+        margin: 0 0 20px 0;
+        font-size: 40px;
+        line-height: 44px;
+        letter-spacing: -0.04em;
+        padding: 0 20px;
+        max-width: 696px;
+      }
+
+      &::after {
+        display: none;
+
+        @include vp-1024 {
+          display: block;
+          content: "";
+          width: 100vw;
+          height: 2px;
+          background-color: $color-royal-blue-1;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          z-index: -1;
+        }
+      }
+    }
+
+    &-desc {
+      font-size: 16px;
+      line-height: 22px;
+      color: $color-storm-grey-1;
+      margin: 0;
+
+      @include vp-1024 {
+        font-size: 18px;
+        line-height: 24px;
+      }
+    }
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: grid;
+    gap: 12px;
+
+    @media (min-width: 600px) {
+      grid-template-columns: repeat(auto-fit, minmax(234px, 1fr));
+    }
+
+    @media (min-width: 900px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include vp-1024 {
+      column-gap: 25px;
+      row-gap: 60px;
+    }
+
+    @include vp-1304 {
+      column-gap: 24px;
+    }
+  }
+}
